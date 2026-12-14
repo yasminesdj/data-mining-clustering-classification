@@ -16,7 +16,7 @@ The application brings together unsupervised clustering and supervised classific
 
 ### Hierarchical clustering
 
-![Dendrograms](assets/dendrograms.png)
+![Dendrograms](assets/dendograms.png)
 
 ### PCA explained variance
 
